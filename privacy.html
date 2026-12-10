@@ -1,1 +1,417 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Privacy policy | Storm Control</title><link rel="stylesheet" href="style.css"></head><body><header><strong>STORM CONTROL</strong><nav><a href="index.html">Home</a><a href="privacy.html">Privacy</a><a href="mailto:stormcontrol.inventory@gmail.com">Contact</a></nav></header><main><article><span class="eyebrow">STORM CONTROL</span><h1>Privacy policy</h1><p>Effective 10 December 2026</p><h2>Scope</h2><p>This notice describes the Storm Control informational website and its planned Gmail sending integration for operational notifications. Client deployments may require separate privacy notices and agreements.</p><h2>Google user data</h2><p>The Gmail integration requests the gmail.send permission to send operational messages from an authorized Storm Control sender account. It does not request permission to read or delete mailbox messages. Messages may contain inventory alerts, approval requests and other operational reminders, including relevant item or employee information.</p><h2>Use and sharing</h2><p>Google authorization data is intended solely to enable the requested email delivery. The integration uses Google Gmail and a Supabase backend to process delivery requests. Google user data is not intended for advertising, sale or unrelated profiling. Storm Control’s use and transfer of information received from Google APIs must adhere to the Google API Services User Data Policy, including the Limited Use requirements.</p><h2>Security and retention</h2><p>The intended design stores authorization credentials in restricted server-side secrets, not public website files or distributed desktop code. Credentials are needed while the integration is authorized and should be removed when disconnected. Operational record retention is governed by the relevant client arrangements and applicable obligations.</p><h2>Website and contact</h2><p>This website has no account registration, analytics scripts or contact form. Its hosting provider may process technical request information. If you email us, your message and contact information are used to respond to your enquiry.</p><h2>Your choices</h2><p>The sender account owner can revoke Google authorization through their Google Account permissions. For questions, access or deletion requests, contact <a href="mailto:stormcontrol.inventory@gmail.com">stormcontrol.inventory@gmail.com</a>.</p></article></main><footer><span>© 2026 Storm Control</span><a href="privacy.html">Privacy policy</a></footer></body></html>
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description" content="Storm Control Privacy Policy covering personal information, Google user data, Gmail API usage, data protection, retention and deletion.">
+    <title>Privacy Policy | Storm Control</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <strong>STORM CONTROL</strong>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="mailto:stormcontrol.inventory@gmail.com">Contact</a>
+    </nav>
+</header>
+
+<main>
+
+<article>
+
+    <span class="eyebrow">STORM CONTROL</span>
+
+    <h1>Privacy Policy</h1>
+
+    <p>Effective date: 10 December 2026</p>
+    <p>Last updated: 10 December 2026</p>
+
+    <h2>1. Introduction</h2>
+
+    <p>
+        Storm Control is an industrial management software platform
+        developed to assist businesses with inventory management,
+        training and compliance, attendance, vehicle management,
+        employee leave and operational reporting.
+    </p>
+
+    <p>
+        This Privacy Policy explains how Storm Control collects,
+        accesses, uses, stores, protects and shares information,
+        including information associated with its Google Gmail
+        API integration.
+    </p>
+
+    <p>
+        Storm Control Bafokeng is a client-specific deployment
+        of the Storm Control software platform.
+    </p>
+
+    <h2>2. Scope of this Privacy Policy</h2>
+
+    <p>
+        This policy applies to the Storm Control public website
+        and its planned Google Gmail API integration for automated
+        operational email notifications.
+    </p>
+
+    <p>
+        Individual client deployments may be subject to additional
+        privacy notices, contractual arrangements and applicable
+        data protection requirements.
+    </p>
+
+    <h2>3. Google User Data Accessed</h2>
+
+    <p>
+        Storm Control requests the following Google OAuth permission:
+    </p>
+
+    <p>
+        <strong>
+            https://www.googleapis.com/auth/gmail.send
+        </strong>
+    </p>
+
+    <p>
+        This permission allows Storm Control to send email messages
+        on behalf of an authorised Gmail account.
+    </p>
+
+    <p>
+        The integration processes information necessary to
+        authenticate with Google and deliver authorised email
+        notifications, including:
+    </p>
+
+    <ul>
+        <li>The designated sender email address.</li>
+        <li>Google OAuth access tokens and refresh tokens.</li>
+        <li>Email delivery responses and message identifiers.</li>
+        <li>Recipient addresses, email subjects and message content
+            submitted for delivery.</li>
+    </ul>
+
+    <p>
+        Storm Control does not request Google permissions to:
+    </p>
+
+    <ul>
+        <li>Read existing Gmail inbox messages.</li>
+        <li>Retrieve existing email attachments.</li>
+        <li>Delete email messages.</li>
+        <li>Modify existing mailbox contents.</li>
+        <li>Access Google Drive files.</li>
+        <li>Access Google Contacts.</li>
+        <li>Access Google Calendar information.</li>
+    </ul>
+
+    <h2>4. How Google User Data Is Used</h2>
+
+    <p>
+        Google API access is used exclusively to enable the
+        authorised operational email notification functionality
+        of Storm Control.
+    </p>
+
+    <p>
+        These notifications may include:
+    </p>
+
+    <ul>
+        <li>Low-stock and minimum inventory alerts.</li>
+        <li>Locked-item and controlled inventory approval requests.</li>
+        <li>Training and certification expiry reminders.</li>
+        <li>Medical surveillance and vetting expiry reminders.</li>
+        <li>Vehicle service and licence expiry reminders.</li>
+        <li>Plant access card expiry reminders.</li>
+        <li>Other authorised operational notifications.</li>
+    </ul>
+
+    <p>
+        Storm Control does not use Google user data for advertising,
+        marketing profiles, unrelated analytics, credit assessment
+        or the training of artificial intelligence models.
+    </p>
+
+    <p>
+        Storm Control does not sell Google user data.
+    </p>
+
+    <h2>5. Data Sharing and Disclosure</h2>
+
+    <p>
+        Information necessary for email delivery may be processed
+        by the following service providers:
+    </p>
+
+    <ul>
+        <li>
+            <strong>Google Gmail:</strong>
+            Authentication and delivery of authorised email messages.
+        </li>
+
+        <li>
+            <strong>Supabase:</strong>
+            Backend processing, restricted credential storage
+            and operational database services.
+        </li>
+
+        <li>
+            <strong>GitHub Pages:</strong>
+            Hosting of the public Storm Control website.
+            Google OAuth credentials are not stored on this website.
+        </li>
+    </ul>
+
+    <p>
+        Operational email content is disclosed to the designated
+        recipients configured for the relevant client deployment.
+    </p>
+
+    <p>
+        Google user data is not transferred to advertisers,
+        data brokers or unrelated third parties.
+    </p>
+
+    <p>
+        Information may also be disclosed where required by
+        applicable law or where necessary to address legitimate
+        security incidents, subject to applicable legal requirements.
+    </p>
+
+    <h2>6. Data Storage and Protection</h2>
+
+    <p>
+        The Gmail integration is designed to store Google OAuth
+        credentials in restricted server-side secrets within
+        the Supabase backend.
+    </p>
+
+    <p>
+        The intended security controls include:
+    </p>
+
+    <ul>
+        <li>Restricted server-side credential storage.</li>
+        <li>Encrypted HTTPS communication.</li>
+        <li>Authenticated device sessions.</li>
+        <li>Role-based access restrictions.</li>
+        <li>Database access controls.</li>
+        <li>Independent client database configurations.</li>
+        <li>Restricted access to administrative operations.</li>
+    </ul>
+
+    <p>
+        Google OAuth credentials must not be included in public
+        website files, public source code repositories or
+        distributed desktop application code.
+    </p>
+
+    <p>
+        Storm Control requests only the Google API permissions
+        necessary for its authorised email-sending functionality.
+    </p>
+
+    <p>
+        Although appropriate security measures are intended to
+        protect information, no electronic storage or transmission
+        method can guarantee absolute security.
+    </p>
+
+    <h2>7. Data Retention</h2>
+
+    <p>
+        Google OAuth refresh tokens are retained only while
+        the Gmail integration remains authorised and operational.
+    </p>
+
+    <p>
+        Short-lived access tokens are used to authenticate
+        authorised Gmail API requests and are not intended
+        for permanent storage.
+    </p>
+
+    <p>
+        When the Gmail integration is disconnected, its stored
+        authorisation credentials are to be removed from the
+        backend configuration.
+    </p>
+
+    <p>
+        Operational records, transaction histories, notification
+        records and audit logs are retained according to the
+        relevant client arrangements, operational requirements
+        and applicable legal obligations.
+    </p>
+
+    <p>
+        Emails delivered through Gmail may remain in the sender's
+        Sent folder and recipients' mailboxes according to their
+        respective email retention settings.
+    </p>
+
+    <h2>8. Data Deletion and Revocation of Access</h2>
+
+    <p>
+        The authorised Google account owner may revoke
+        Storm Control's Google account access at any time
+        through their Google Account settings:
+    </p>
+
+    <p>
+        <a href="https://myaccount.google.com/connections">
+            Manage Google Account Connections
+        </a>
+    </p>
+
+    <p>
+        Revoking access prevents Storm Control from continuing
+        to use the revoked Google authorisation.
+    </p>
+
+    <p>
+        Requests to disconnect the integration or delete
+        stored Google authorisation credentials may also be
+        submitted directly to Storm Control.
+    </p>
+
+    <p>
+        Individuals may submit requests concerning access,
+        correction or deletion of their personal information
+        by contacting:
+    </p>
+
+    <p>
+        <a href="mailto:stormcontrol.inventory@gmail.com">
+            stormcontrol.inventory@gmail.com
+        </a>
+    </p>
+
+    <p>
+        Requests will be assessed according to applicable
+        privacy legislation, contractual responsibilities
+        and legitimate record-retention obligations.
+    </p>
+
+    <h2>9. Google API Services User Data Policy</h2>
+
+    <p>
+        Storm Control's use and transfer to any other app
+        of information received from Google APIs will adhere
+        to the
+        <a href="https://developers.google.com/terms/api-services-user-data-policy">
+            Google API Services User Data Policy
+        </a>,
+        including the Limited Use requirements.
+    </p>
+
+    <p>
+        Google user data is used only to provide and support
+        the authorised email notification functionality
+        described in this Privacy Policy.
+    </p>
+
+    <p>
+        Storm Control does not use Google user data for
+        purposes unrelated to the authorised functionality.
+    </p>
+
+    <h2>10. Public Website Privacy</h2>
+
+    <p>
+        The public Storm Control website is an informational
+        website and does not require visitors to register
+        or sign into an account.
+    </p>
+
+    <p>
+        The website does not contain advertising trackers,
+        analytics scripts or an online contact form.
+    </p>
+
+    <p>
+        The website hosting provider may process technical
+        information necessary to deliver and protect
+        the website.
+    </p>
+
+    <p>
+        Visitors who contact Storm Control by email voluntarily
+        provide their email address and any information included
+        in their correspondence.
+    </p>
+
+    <p>
+        This information is used to respond to enquiries
+        and provide relevant assistance.
+    </p>
+
+    <h2>11. Personal Information and Applicable Law</h2>
+
+    <p>
+        Storm Control aims to process personal information
+        responsibly and in accordance with applicable
+        data protection legislation, including South Africa's
+        Protection of Personal Information Act (POPIA),
+        where applicable.
+    </p>
+
+    <p>
+        Client organisations remain responsible for ensuring
+        that their use of Storm Control and the personal
+        information entered into the software complies with
+        their applicable legal obligations.
+    </p>
+
+    <h2>12. Changes to this Privacy Policy</h2>
+
+    <p>
+        This Privacy Policy may be updated when Storm Control's
+        functionality, data-handling practices, service providers
+        or applicable legal requirements change.
+    </p>
+
+    <p>
+        The latest version will remain available on this
+        publicly accessible website.
+    </p>
+
+    <h2>13. Contact Information</h2>
+
+    <p>
+        For privacy questions, Google account access requests,
+        data deletion requests or general enquiries,
+        please contact:
+    </p>
+
+    <p><strong>Storm Control</strong></p>
+
+    <p>
+        Email:
+        <a href="mailto:stormcontrol.inventory@gmail.com">
+            stormcontrol.inventory@gmail.com
+        </a>
+    </p>
+
+    <p>South Africa</p>
+
+</article>
+
+</main>
+
+<footer>
+    <span>&copy; 2026 Storm Control</span>
+    <a href="privacy.html">Privacy Policy</a>
+</footer>
+
+</body>
+
+</html>
